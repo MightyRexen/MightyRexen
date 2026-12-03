@@ -1,16 +1,19 @@
-## Hi there 👋
+hi there, Labeeb Khan here this side. 
+[write to me](mailto:labeebk.dev@gmail.com)
 
-<!--
-**MightyRexen/MightyRexen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+I build end-to-end prototypes first, wire up the hardware or cloud backend until it breaks, and document what actually survived.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+### within arm's reach
+
+**Java · C++ · Python · C** — plus Go, Arduino, and JS.    
+Breadboards, datasheets, cloud consoles, and the occasional late-night debugging session.
+
+---
+
+*Because good engineering should solve real problems, not just pass test cases.*
+
+
+
+
