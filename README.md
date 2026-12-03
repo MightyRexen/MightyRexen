@@ -2,7 +2,7 @@ hi there, Labeeb Khan here this side.
 [write to me](mailto:labeebk.dev@gmail.com)
 
 
-I build end-to-end prototypes first, wire up the hardware or cloud backend until it breaks, and document what actually survived.
+I build end-to-end prototypes first, wire up the hardware or backend until it breaks, and document what actually survived.
 
 
 ### within arm's reach
